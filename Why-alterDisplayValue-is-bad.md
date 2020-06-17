@@ -1,5 +1,3 @@
-taken from: https://github.com/designitgmbh/monkeyTables/wiki/Why-alterDisplayValue-is-bad
-
 When using "alterDisplayValue" on a column, the database is not aware of the changes we do, and most probably cannot filter or sort correctly anymore. MonkeyTables uses only the database for sorting and filtering, and thus the database needs to be aware of the real data. Using the database for these tasks has the main advantage, that it generally performs much better even on big data sets.
 
 ### When to make the database aware of our changes
